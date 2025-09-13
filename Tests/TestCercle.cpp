@@ -5,13 +5,16 @@
 #include <assert.h>
 
 #include "../Formes/Cercle.h"
+#include "../Formes/Forme.h"
 
 void testSimpleCercle()
 {
-    Cercle c = Cercle(Vecteur(1, 2), 5);
+    Cercle c = Cercle(Vecteur(1, 2), 5,30);
     assert(c.getCentreX() == 1 && c.getCentreY() == 2 && c.getRayon() == 5);
     // cout << c.getAire();
-    // cout << c;
+    cout << c;
+
+
     cout << "Tous les tests de testSimpleCercle sont passes" << endl;
 }
 

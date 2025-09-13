@@ -4,12 +4,12 @@
 
 #ifndef DESSINFORMES_CERCLE_H
 #define DESSINFORMES_CERCLE_H
-#include <math.h>
-
-#include "../OutilsMath/Vecteur.h"
 
 
-class Cercle
+#include "Forme.h"
+
+
+class Cercle : public Forme
 {
 private:
     Vecteur centre;
@@ -17,7 +17,7 @@ private:
 
 public:
     /************************************== Constructeurs ==***************************************/
-    explicit Cercle(const Vecteur& centre, const float& rayon)
+    explicit Cercle(const Vecteur& centre, const float& rayon, const int& couleur) : Forme(couleur)
     {
         this->centre = centre;
         this->rayon = rayon;
@@ -60,7 +60,7 @@ public:
     operator string() const
     {
         ostringstream oss;
-        oss << "Cercle, centre : " << centre << "Rayon : " << rayon << endl;
+        oss << "Cercle, centre : " << centre << "Rayon : " << rayon << " Couleur : " << couleur << endl;
         return oss.str();
     }
 
@@ -72,9 +72,5 @@ public:
     }
 };
 
-inline ostream& operator<<(ostream& o, const Cercle& c)
-{
-    return o << (string)c;
-}
 
 #endif //DESSINFORMES_CERCLE_H

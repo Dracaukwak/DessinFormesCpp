@@ -12,4 +12,5 @@ add_executable(testVecteurExe Tests/TestVecteur.cpp
 add_executable(TestCercle Tests/TestCercle.cpp
         OutilsMath/Vecteur.cpp
         Formes/Cercle.cpp
+        Formes/Forme.cpp
 )

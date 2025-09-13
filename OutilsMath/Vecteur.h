@@ -48,7 +48,7 @@ public:
     operator string() const
     {
         ostringstream oss;
-        oss << "x = " << x << " y = " << y << endl;
+        oss << x << ", " << y;
         return oss.str();
     }
 

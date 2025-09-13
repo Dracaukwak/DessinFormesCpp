@@ -14,3 +14,8 @@ add_executable(TestCercle Tests/TestCercle.cpp
         Formes/Cercle.cpp
         Formes/Forme.cpp
 )
+
+add_executable(testClientExe Tests/TestClient.cpp
+        ClientTCP/ClientForme.cpp
+)
+target_link_libraries(testClientExe ws2_32)

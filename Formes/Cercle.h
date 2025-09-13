@@ -60,7 +60,7 @@ public:
     operator string() const
     {
         ostringstream oss;
-        oss << "Cercle, centre : " << centre << "Rayon : " << rayon << " Couleur : " << couleur << endl;
+        oss << "Cercle, " << centre << ", " << rayon << ", " << couleur << endl;
         return oss.str();
     }
 

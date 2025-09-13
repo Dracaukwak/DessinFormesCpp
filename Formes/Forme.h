@@ -12,6 +12,7 @@ protected:
     int couleur;
 
 public:
+
     explicit Forme(const int& couleur) : couleur(couleur)
     {
     }

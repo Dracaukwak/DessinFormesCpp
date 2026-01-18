@@ -17,7 +17,7 @@ private:
 
 public:
     /************************************== Constructeurs ==***************************************/
-    explicit Cercle(const Vecteur& centre, const float& rayon, const int& couleur) : Forme(couleur)
+    explicit Cercle(const string& couleur, const Vecteur& centre, const float& rayon) : Forme(couleur)
     {
         this->centre = centre;
         this->rayon = rayon;
@@ -72,5 +72,6 @@ public:
     }
 };
 
+/************************************== l'opérateur << est hérité ==***************************************/
 
 #endif //DESSINFORMES_CERCLE_H

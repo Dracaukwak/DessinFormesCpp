@@ -6,24 +6,25 @@
 #define DESSINFORMES_FORME_H
 #include "../OutilsMath/Vecteur.h"
 #include <math.h>
+#include <string>
 class Forme
 {
 protected:
-    int couleur;
+    string couleur;
 
 public:
 
-    explicit Forme(const int& couleur) : couleur(couleur)
+    explicit Forme(const string& couleur) : couleur(couleur)
     {
     }
 
 
-    const int& getCouleur() const
+    const string& getCouleur() const
     {
         return couleur;
     }
 
-    void setCouleur(const int& newCouleur)
+    void setCouleur(const string& newCouleur)
     {
         couleur = newCouleur;
     }
@@ -35,7 +36,7 @@ public:
         oss << "Forme : couleur = " << couleur << endl;
         return oss.str();
     }
-
+    /************************************== Méthode métier ==***************************************/
     virtual float getAire() const = 0;
 };
 

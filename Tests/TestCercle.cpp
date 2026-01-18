@@ -9,13 +9,15 @@
 
 void testSimpleCercle()
 {
-    Cercle c = Cercle(Vecteur(1, 2), 5, 30);
+    Cercle c = Cercle("rouge",Vecteur(1, 2), 5);
+    int testPasse = 0;
     assert(c.getCentreX() == 1 && c.getCentreY() == 2 && c.getRayon() == 5);
-    // cout << c.getAire();
+     testPasse++;
+    cout << c.getAire();
     cout << c;
 
-
-    cout << "Tous les tests de testSimpleCercle sont passes" << endl;
+    cout << "Les test(s) se sont bien deroule(s)" << endl;
+    cout << testPasse << " test(s) realise(s)" << endl;
 }
 
 int main(int argc, char** argv)

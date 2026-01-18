@@ -19,3 +19,9 @@ add_executable(testClientExe Tests/TestClient.cpp
         ClientTCP/ClientForme.cpp
 )
 target_link_libraries(testClientExe ws2_32)
+add_executable(testSegment Tests/TestSegment.cpp
+        Formes/Segment.cpp
+        Formes/Segment.h)
+add_executable(testGroupe Tests/TestGroupe.cpp
+        Formes/Groupe.cpp
+        Formes/Groupe.h)
